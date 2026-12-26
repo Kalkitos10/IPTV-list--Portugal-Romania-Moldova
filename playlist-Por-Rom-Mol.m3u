@@ -23,8 +23,6 @@ https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
 https://live4dai.antenaplay.ro/live2_sdi07/live2_sdi07_600k.m3u8
 #EXTINF:-1,Comedy Play
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
-#EXTINF:-1,Dotto TV
-https://live.dottotv.ro/index.m3u8
 #EXTINF:-1,FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1,FILMBOX+ Hits
@@ -169,8 +167,6 @@ https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
 https://video-auth7.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9OS8yNC8yMDI2IDQ6MTI6NSBQTSZoYXNoX3ZhbHVlPVRIdVdlcXpJR2ducjdaZ0NuR09idUE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1jZmIxOWRlYy0zNWI5LTRkOTYtYmQ5YS05ZjJlNWFiODYyOTI=
 #EXTINF:-1,TVI Ficcao
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:-1,Hit FM
-https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="GaliciaTVEuropa.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVG.png",TV Galicia
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CanalMacau.mo" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TDM-Teledifusão_de_Macau.png",TDM-Macau-Pt
@@ -194,8 +190,6 @@ https://v0.trm.md/static/streaming-playlists/hls/9b79338b-1870-4cd7-91d4-0f6ce5c
 https://v0.trm.md/static/streaming-playlists/hls/d5fafab0-9c37-4746-9e7a-b2d6c0427015/master.m3u8
 #EXTINF:-1,Moldova TV
 https://moldovatv.ro/live-tv/live.m3u8
-#EXTINF:-1,Noroc TV
-https://media.noroc.tv/noroc/bitrate_1080p.m3u8
 #EXTINF:-1,Privesc TV 
 https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 #EXTINF:-1,PRO TV Chisinau

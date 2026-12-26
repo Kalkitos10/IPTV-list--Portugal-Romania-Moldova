@@ -1,6 +1,14 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Antena1.ro@SD" tvg-logo="https://i.imgur.com/EPmwuuv.png" group-title="General",Antena 1 (Romania)
 https://live4dai.antenaplay.ro/live2_sdi14/live2_sdi14_600k.m3u8
+tvg-logo="http://apk.cx/logouri/aantena1hd.png" group ... ,ANTENA 1 FHD
+http://provider-us.com:8080/live/LuminitaMary/gBJMaut/8037.m3u
+#EXTINF:1 tvg-id="Antena 1 HD" tvg-name="ANTENA 1 2K"
+tvg-logo="http://apk.cx/logouri/aantena1hd.png" group -... ,ANTENA 1 2K
+http://provider-us.com:8080/live/LuminitaMary/gBJMaut/8036.m3u
+#EXTINF:1 tvg-id="Antena 1 HD" tvg-name="ANTENA 1 ULTRA HD"
+tvg-logo="http://apk.cx/logouri/aantena1hd.png"
+http://provider-us.com:8080/live/LuminitaMary/gBJMaut/19393.m3u
 #EXTINF:-1 tvg-id="A7TV.ro@SD" tvg-logo="https://i.imgur.com/RmFg8BN.png" group-title="General",A7 TV
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-id="Acasa.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Acasa_2022_flat.png/960px-Acasa_2022_flat.png" group-title="Entertainment",Acasa HD

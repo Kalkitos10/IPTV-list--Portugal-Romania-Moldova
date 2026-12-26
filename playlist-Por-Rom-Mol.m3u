@@ -11,10 +11,6 @@ http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6945/index.m3u8
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
 #EXTINF:-1,B1
 https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8
-#EXTINF:-1,Aleph Business 
-https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
-#EXTINF:-1,Aleph News
-https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8
 #EXTINF:-1,Alfa Omega TV
 https://aom-live.maghost.ro/aomTV/streams/OOztu5o9Fx6dh9mD1711027803849.m3u8
 #EXTINF:-1,Antena International
@@ -23,24 +19,10 @@ https://live4dai.antenaplay.ro/live2_sdi06/live2_sdi06_600k.m3u8
 https://stream1.antenaplay.ro/live/AntenaMonden/playlist.m3u8
 #EXTINF:-1,Antena Stars
 https://live4dai.antenaplay.ro/live2_sdi07/live2_sdi07_600k.m3u8
-#EXTINF:-1,Arges TV
-https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
-#EXTINF:-1,Atomic Academy TV
-https://atomic.streamnet.ro/academia.m3u8
-#EXTINF:-1,Atomic TV
-https://atomic.streamnet.ro/atomictv.m3u8
-#EXTINF:-1,Bollywood Film
-https://tvextra-hls.b-cdn.net/bollywoodfilm/bollywoodfilm.m3u8
-#EXTINF:-1,Boom TV
-https://tvboom.ro/live-tv/live.m3u8
-#EXTINF:-1,Columna TV
-https://cdn.streamnet.pro/columnatv/live/playlist.m3u8
 #EXTINF:-1,Comedy Play
 https://stream1.antenaplay.ro/live/ComedyPlay/chunklist.m3u8
 #EXTINF:-1,Dotto TV
 https://live.dottotv.ro/index.m3u8
-#EXTINF:-1,EMI TV
-https://astra.emitv.ro/hls/emi/index.m3u8
 #EXTINF:-1,FILMBOX+ Comedy
 https://nosignal1.antenaplay.ro/hls/fb-comedy-hd/index.m3u8
 #EXTINF:-1,FILMBOX+ Hits
@@ -53,26 +35,10 @@ https://nosignal1.antenaplay.ro/hls/fb-one-sd/index.m3u8
 https://live4dai.antenaplay.ro/live2_aws4_sdi12/live2_aws4_sdi12_600k.m3u8
 #EXTINF:-1,HD 365 TV
 https://s2.netstreaming.eu/hd365.m3u8
-#EXTINF:-1,Hunedoara 1
-https://netstreaming.eu/hd1.m3u8
-#EXTINF:-1,Inedit TV
-https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8
-#EXTINF:-1,Informatia TV
-https://informatia.streamnet.ro/mobile_tv/informatiatv.m3u8
-#EXTINF:-1,JOB TV
-https://jobtvserver.eu/hls/stream.m3u8
 #EXTINF:-1,Kanal D
 https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1,Kanal D2
 https://stream2.kanald.ro/iphone/knd2-live.m3u8
-#EXTINF:-1,Kiss TV 
-https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
-#EXTINF:-1,LiraTV 
-https://cloud2.streaminglivehd.com:1936/liratv/liratv/playlist.m3u8
-#EXTINF:-1,MediCOOL TV
-https://live77cdn2.antenaplay.ro/live2_fast/ch1/stream.m3u8
-#EXTINF:-1,Metropola TV
-https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 #EXTINF:-1,Mireasa
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1,Misa TV
@@ -136,16 +102,10 @@ https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
 https://tvr-international.lg.mncdn.com/tvrinternational/smil:tvrinternational.smil/playlist.m3u8
 #EXTINF:-1,TVR Sport
 https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
-#EXTINF:-1,TVR Targu-Mures
-https://tvr-tgmures.lg.mncdn.com/tvrtgmures/smil:tvrtgmures.smil/playlist.m3u8
-#EXTINF:-1,TVR Timisoara
-https://tvr-timisoara.lg.mncdn.com/tvrtimisoara/smil:tvrtimisoara.smil/playlist.m3u8
 #EXTINF:-1,ARTV (PORTUGAL)
 https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8
 #EXTINF:-1,Euronews Portugues
 https://euronews-euronews-portuguese-1-pt.samsung.wurl.tvplaylist.m3u8
-#EXTINF:-1,ON FM
-https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="CNN Portugal.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Portugal.png",CNN Portugal
 https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8
 #EXTINF:-1,Porto Canal
@@ -183,9 +143,15 @@ https://streaming-live.rtp.pt/liverepeater/rtpi.smil/manifest.mpd
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtpacores
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|361dcf6c7722365988b3dc92032a668c:b94b292f59fbc04d3bad05116341259c
 https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/manifest.mpd
-#EXTINF:-1,SIC
-https://sic.live.impresa.pt/sic.m3u8
-#EXTINF:-1,SIC Noticias
+#EXTINF:-1 group-title="TV" tvg-id="SIC.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC.pt.png",SIC
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://opto.sic.pt
+#EXTVLCOPT:http-referrer=https://opto.sic.pt/
+https://sic.live.impresa.pt/sic1080p.m3u8
+#EXTINF:-1 group-title="TV" tvg-id="SICNoticias.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png",SIC Notícias
+#EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0"
+#EXTVLCOPT:http-origin=https://sicnoticias.pt
+#EXTVLCOPT:http-referrer=https://sicnoticias.pt/
 https://sicnot.live.impresa.pt/sicnot.m3u8
 #EXTINF:-1 group-title="TV" tvg-id="SICAltaDefinicao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC-Alta-Definição.png",SIC Alta Definição
 #EXTVLCOPT:http-user-agent="Mozilla/5.0 (X11; Linux x86_64; rv:152.0) Gecko/20100101 Firefox/152.0"

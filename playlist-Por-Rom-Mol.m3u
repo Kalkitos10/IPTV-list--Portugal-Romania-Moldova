@@ -74,8 +74,6 @@ https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
 https://stream.realitatea.net/realitatea/sportiva_md/ts:playlist.m3u8
 #EXTINF:-1,Realitatea Star
 https://stream.realitatea.net/realitatea/star_md/ts:playlist.m3u8
-#EXTINF:-1,ROTV Valencia
-https://rotv.romediavalencia.com:3839/live/rotvlive.m3u8
 #EXTINF:-1,Tele 7ABC
 https://live.tele7abc.ro/hls/stream/index.m3u8
 #EXTINF:-1,Tele 7music
@@ -86,8 +84,6 @@ https://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 https://vdo.ssl-stream.com:3247/stream/play.m3u8
 #EXTINF:-1,Telestar 1
 https://dvb.tennet.ro/mobile_tv/telestar.m3u8
-#EXTINF:-1,TraLaLa TV
-https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
 #EXTINF:-1,TV Plus Suceava
 https://85.186.22.140/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1,TVR 1
@@ -96,14 +92,8 @@ https://tvr-1.lg.mncdn.com/tvr1/smil:tvr1.smil/playlist.m3u8
 https://tvr-2.lg.mncdn.com/tvr2/smil:tvr2.smil/playlist.m3u8
 #EXTINF:-1,TVR 3
 https://tvr-3.lg.mncdn.com/tvr3/smil:tvr3.smil/playlist.m3u8
-#EXTINF:-1,TVR Cluj
-https://tvr-cluj.lg.mncdn.com/tvrcluj/smil:tvrcluj.smil/playlist.m3u8
-#EXTINF:-1,TVR Craiova
-https://tvr-craiova.lg.mncdn.com/tvrcraiova/smil:tvrcraiova.smil/playlist.m3u8
 #EXTINF:-1,TVR Cultural
 https://tvr-cultural.lg.mncdn.com/tvrcultural/smil:tvrcultural.smil/playlist.m3u8
-#EXTINF:-1,TVR Iasi
-https://tvr-iasi.lg.mncdn.com/tvriasi/smil:tvriasi.smil/playlist.m3u8
 #EXTINF:-1,TVR Info
 https://tvr-info.lg.mncdn.com/tvrinfo/smil:tvrinfo.smil/playlist.m3u8
 #EXTINF:-1,TVR International
